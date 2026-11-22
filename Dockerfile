@@ -7,7 +7,7 @@
 # ./cmd/chipin, then `docker build --build-context .=.` from here — or just
 # run `goreleaser release --snapshot --clean`, which does both steps for
 # every supported platform.
-FROM gcr.io/distroless/static-debian13:nonroot@sha256:2293b36c7c9082bf4115aab724b4d2cddec82c8eba39bf27ac0517e159acf150
+FROM gcr.io/distroless/static-debian13:nonroot@sha256:89e00a7e78df216bcbf495e7f43135f03ddbd3e98024a4104731872d6c8cf3c6
 ARG TARGETPLATFORM
 WORKDIR /app
 COPY $TARGETPLATFORM/chipin /app/chipin
